@@ -1,0 +1,12 @@
+Emp_ID,Name,Age,Gender,Department,Salary,Experience,City
+101,Bhavya,25,Female,IT,35000,2,Hyderabad
+102,Krushitha,28,Female,HR,40000,4,Chennai
+103,Hasini,30,Female,Finance,50000,6,Bangalore
+104,Kushali,26,Female,IT,45000,3,Hyderabad
+105,Arjun,35,Male,Marketing,60000,10,Mumbai
+106,Rahul,29,Male,HR,42000,5,Delhi
+107,Varshitha,32,Female,Finance,55000,8,Chennai
+108,Anjali,24,Female,IT,32000,1,Bangalore
+109,Vikram,40,Male,Marketing,75000,15,Mumbai
+110,Samyuktha,27,Female,Finance,48000,4,Hyderabad
+
